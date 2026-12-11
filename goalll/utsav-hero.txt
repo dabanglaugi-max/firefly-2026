@@ -1,0 +1,4 @@
+Semester: I
+Section: A
+Name: Utsav Timsina
+Git knowledge: A
